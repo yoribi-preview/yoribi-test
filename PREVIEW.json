@@ -1,8 +1,8 @@
 {
   "purpose": "Isolated iPhone preview; NOT published",
-  "createdAt": "2026-11-07T12:49:44.677Z",
-  "sourceVersion": "1.6.0",
-  "appVersion": "1.6.0-candidate",
+  "createdAt": "2026-12-03T16:15:19.826Z",
+  "sourceVersion": "1.7.0",
+  "appVersion": "1.8.0-candidate",
   "releaseChannel": "candidate",
   "officialRelease": false,
   "avatarDiagnostics": false,
@@ -31,6 +31,7 @@
     "Notebook-style home view combining the next and upcoming birthdays and anniversaries",
     "Birthday navigation flame is aligned above the candle",
     "Removed the obsolete person-menu date move while preserving calendar drag and long-press moves",
+    "Birthday and anniversary highlights with daily optional confetti and reduced-motion support",
     "Multi-category calendar visibility controls",
     "Category backup format v2 with v0/v1 restore compatibility",
     "X profile URL username auto-fill guidance",
@@ -48,14 +49,14 @@
   },
   "files": [
     {
-      "path": "assets/index-B5B_Jvav.js",
-      "bytes": 228789,
-      "sha256": "00b663d042b573de3e0b8d88f98593c41ae6ea6c2688d41d0b7c23dfb69ce765"
+      "path": "assets/index-BaNr5nXS.js",
+      "bytes": 238589,
+      "sha256": "b72be36db5c4608a3825198140d7184f78dc5b2fb4d88e02510f07d6dcdae27a"
     },
     {
-      "path": "assets/index-PGgyP6kj.css",
-      "bytes": 48435,
-      "sha256": "7aaaeefdc1b54ba1af4adf0b874774eefd40feb4bb76668bee55eb24b21eced9"
+      "path": "assets/index-CYNb1LUk.css",
+      "bytes": 52552,
+      "sha256": "9c623f942dffd40d317a61beb4b2be565e478884e8d5a2d01e00d9aeb6196be8"
     },
     {
       "path": "fonts/zen-maru-gothic/METADATA.pb",
@@ -115,7 +116,7 @@
     {
       "path": "index.html",
       "bytes": 23592,
-      "sha256": "f4a6deda8dbc6b0e445b0f794607bffdf52df4fb6761f4c04c29fecd021ca429"
+      "sha256": "63c492fc1a20b6fe6fac4a102e62f355da5c1a641579e416e59bb764759e2a41"
     },
     {
       "path": "manifest.webmanifest",
@@ -125,7 +126,7 @@
     {
       "path": "sw.js",
       "bytes": 2898,
-      "sha256": "644bb165af6deabe8e3c4faed85b64a1cd6a8955fb11a235d7c5fa8f934476bf"
+      "sha256": "5ab44411b6abb3fe8292212bda2076ca0759f1925f1b714161c0c0ae597c3b9e"
     }
   ]
 }
