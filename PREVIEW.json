@@ -1,6 +1,6 @@
 {
   "purpose": "Isolated iPhone preview; NOT published",
-  "createdAt": "2026-12-03T16:15:19.826Z",
+  "createdAt": "2026-12-11T16:32:47.470Z",
   "sourceVersion": "1.7.0",
   "appVersion": "1.8.0-candidate",
   "releaseChannel": "candidate",
@@ -31,7 +31,7 @@
     "Notebook-style home view combining the next and upcoming birthdays and anniversaries",
     "Birthday navigation flame is aligned above the candle",
     "Removed the obsolete person-menu date move while preserving calendar drag and long-press moves",
-    "Birthday and anniversary highlights with daily optional confetti and reduced-motion support",
+    "Birthday and anniversary highlights with launch-scoped confetti, local date rollover and reduced-motion support",
     "Multi-category calendar visibility controls",
     "Category backup format v2 with v0/v1 restore compatibility",
     "X profile URL username auto-fill guidance",
@@ -49,9 +49,9 @@
   },
   "files": [
     {
-      "path": "assets/index-BaNr5nXS.js",
-      "bytes": 238589,
-      "sha256": "b72be36db5c4608a3825198140d7184f78dc5b2fb4d88e02510f07d6dcdae27a"
+      "path": "assets/index-B9hc884S.js",
+      "bytes": 238296,
+      "sha256": "fb097321880ca0bd7c02112300b99810dd39e0ad31f47e323e2ac0dd89d82a10"
     },
     {
       "path": "assets/index-CYNb1LUk.css",
@@ -116,7 +116,7 @@
     {
       "path": "index.html",
       "bytes": 23592,
-      "sha256": "63c492fc1a20b6fe6fac4a102e62f355da5c1a641579e416e59bb764759e2a41"
+      "sha256": "9bb6c052ec2a6baacf9f47321b6c30fe013cf7f7d3e9d2e719827b055cea081c"
     },
     {
       "path": "manifest.webmanifest",
@@ -126,7 +126,7 @@
     {
       "path": "sw.js",
       "bytes": 2898,
-      "sha256": "5ab44411b6abb3fe8292212bda2076ca0759f1925f1b714161c0c0ae597c3b9e"
+      "sha256": "de8a13c4c62e1265ea8464e4c2ab82380efbb0abf930c69f5b7b5adc94ce3c8f"
     }
   ]
 }
